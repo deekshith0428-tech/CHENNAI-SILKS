@@ -67,11 +67,15 @@ export default function Contact() {
           <div className="rounded-3xl overflow-hidden luxury-shadow min-h-[400px]">
             <iframe
               title="Chennai Silk House Location"
-              src="https://www.google.com/maps?q=Bongul+Bazar+Road+Kurnool+Andhra+Pradesh&output=embed"
+              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1141.1900445883605!2d78.04949156568506!3d15.830798655720248!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb5e763920416a3%3A0x7ae8bbc5563d8b37!2sChennai%20Silk%20House!5e0!3m2!1sen!2sin!4v1783958915658!5m2!1sen!2sin"
               className="w-full h-full min-h-[400px] border-0"
+              width="600"
+              height="450"
+              style={{ border: 0 }}
+              allowFullScreen
               loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            />
+              referrerPolicy="strict-origin-when-cross-origin"
+            ></iframe>
           </div>
         </motion.div>
       </div>
